@@ -2,8 +2,8 @@ const productsData = [
   {
     id: 's1',
     name: 'Custom Bike Seat Cover',
-    price: 500,
-    priceLabel: 'Starting From ₹500',
+    price: 400,
+    priceLabel: 'Starting From ₹400',
     category: 'Bike Services',
     image: './assets/service-bike.png',
     description: 'Custom modifications and premium stitching for all bike models.'
@@ -28,21 +28,21 @@ const productsData = [
   },
   {
     id: 's4',
-    name: 'Custom Handmade Bags',
+    name: 'Custom School Bags',
     price: 800,
     priceLabel: 'Starting From ₹800',
     category: 'Bag Works',
-    image: './assets/service-bag.png',
-    description: 'Bespoke bag design and stitching according to customer requirements.'
+    image: './assets/service-schoolbag.png',
+    description: 'Bespoke school bag design and stitching according to customer requirements.'
   },
   {
     id: 's5',
-    name: 'Ready-made Bags (Wholesale)',
+    name: 'Ready-made School Bags (Wholesale)',
     price: 300,
     priceLabel: 'Wholesale Pricing',
     category: 'Bag Works',
-    image: './assets/service-bag.png',
-    description: 'Bulk supply of quality ready-made bags at competitive prices.'
+    image: './assets/service-schoolbag.png',
+    description: 'Bulk supply of quality ready-made school bags at competitive prices.'
   },
   {
     id: 's6',
@@ -52,6 +52,15 @@ const productsData = [
     category: 'Car Services',
     image: './assets/service-car.png',
     description: 'Full interior customization including doors, dashboard, and ceiling.'
+  },
+  {
+    id: 's7',
+    name: 'Sofa Reworks & Rebuilt',
+    price: 1500,
+    priceLabel: 'Starting From ₹1,500',
+    category: 'Sofa Services',
+    image: './assets/service-sofa.png',
+    description: 'Complete sofa rebuilding and reupholstery with premium materials. Restore your old sofa to brand new condition.'
   }
 ];
 
