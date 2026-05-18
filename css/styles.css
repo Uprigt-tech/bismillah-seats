@@ -470,10 +470,10 @@ textarea:focus::placeholder {
   color: var(--primary-blue) !important;
 }
 
-/* In footer, invert for white logo */
+/* In footer, show white logo */
 .footer .logo img,
 .footer img[src*="logo"] {
-  filter: brightness(0) saturate(100%) invert(1);
+  filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(105%) contrast(105%);
 }
 
 
@@ -771,11 +771,11 @@ textarea:focus::placeholder {
 
 .footer .logo img {
   height: 50px;
-  filter: invert(1);
+  filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(105%) contrast(105%);
 }
 
 .footer .brand-name {
-  color: var(--primary-black);
+  color: var(--white);
   margin-top: 0;
 }
 

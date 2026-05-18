@@ -35,24 +35,8 @@ const productsData = [
     image: './assets/service-schoolbag.png',
     description: 'Bespoke school bag design and stitching according to customer requirements.'
   },
-  {
-    id: 's5',
-    name: 'Ready-made School Bags (Wholesale)',
-    price: 300,
-    priceLabel: 'Wholesale Pricing',
-    category: 'Bag Works',
-    image: './assets/service-schoolbag.png',
-    description: 'Bulk supply of quality ready-made school bags at competitive prices.'
-  },
-  {
-    id: 's6',
-    name: 'Custom Interior Upholstery',
-    price: 2000,
-    priceLabel: 'Call for Quote',
-    category: 'Car Services',
-    image: './assets/service-car.png',
-    description: 'Full interior customization including doors, dashboard, and ceiling.'
-  },
+
+
   {
     id: 's7',
     name: 'Sofa Reworks & Rebuilt',
